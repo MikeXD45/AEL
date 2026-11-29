@@ -1,0 +1,333 @@
+<!DOCTYPE html>
+<html lang="es" class="scroll-smooth">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Una oportunidad para todos | Apoyo Psicológico Anónimo</title>
+  <script src="https://cdn.tailwindcss.com"></script>
+  <script>
+    tailwind.config = {
+      theme: {
+        extend: {
+          colors: {
+            calma: {
+              50: '#f0f9ff',
+              100: '#e0f2fe',
+              600: '#0284c7',
+              700: '#0369a1',
+            },
+            menta: {
+              50: '#f0fdf4',
+              100: '#dcfce7',
+              600: '#16a34a',
+              700: '#15803d',
+            }
+          }
+        }
+      }
+    }
+  </script>
+</head>
+<body class="bg-slate-50 text-slate-800 antialiased selection:bg-calma-100 selection:text-calma-700">
+
+  <!-- Barra de navegación -->
+  <header class="sticky top-0 z-30 bg-white/90 backdrop-blur border-b border-slate-200">
+    <div class="max-w-5xl mx-auto px-4 sm:px-6 h-16 flex items-center justify-between">
+      <div class="flex items-center gap-2.5">
+        <span class="inline-flex h-8 w-8 items-center justify-center rounded-lg bg-menta-100 text-menta-700 font-bold text-sm">
+          UP
+        </span>
+        <span class="font-semibold text-slate-900 tracking-tight">Una oportunidad para todos</span>
+      </div>
+      <nav class="hidden md:flex items-center gap-6 text-sm font-medium text-slate-600">
+        <a href="#como-funciona" class="hover:text-calma-600 transition">Cómo funciona</a>
+        <a href="#acceso-anonimo" class="hover:text-calma-600 transition">Generar pase</a>
+        <a href="#faq" class="hover:text-calma-600 transition">Preguntas</a>
+      </nav>
+      <a href="#acceso-anonimo" class="px-4 py-2 rounded-lg bg-calma-600 hover:bg-calma-700 text-white text-sm font-medium transition shadow-sm">
+        Entrar anónimo
+      </a>
+    </div>
+  </header>
+
+  <!-- Portada / Hero -->
+  <section class="relative overflow-hidden pt-14 pb-16 sm:pt-20 sm:pb-24">
+    <div class="max-w-4xl mx-auto px-4 sm:px-6 text-center">
+      <span class="inline-flex items-center gap-2 px-3.5 py-1 rounded-full text-xs font-medium bg-menta-100 text-menta-700 mb-6">
+        Prototipo de Sostenibilidad · ODS 4 · Cámaras apagadas por defecto
+      </span>
+      <h1 class="text-3xl sm:text-5xl font-bold text-slate-900 tracking-tight leading-tight">
+        Apoyo psicológico universitario <span class="text-calma-600">sin rostro ni juicio</span>
+      </h1>
+      <p class="mt-5 text-base sm:text-lg text-slate-600 max-w-2xl mx-auto leading-relaxed">
+        Un espacio virtual pensado para estudiantes que enfrentan estrés académico, sobrecarga o falta de tiempo.
+        Valida tu condición de alumno, recibe un código anónimo y conversa con confianza sin mostrar tu cámara.
+      </p>
+      <div class="mt-8 flex flex-col sm:flex-row items-center justify-center gap-3">
+        <a href="#acceso-anonimo" class="w-full sm:w-auto px-6 py-3.5 rounded-xl bg-calma-600 hover:bg-calma-700 text-white font-semibold text-sm sm:text-base transition shadow-md">
+          Generar mi código anónimo
+        </a>
+        <a href="#como-funciona" class="w-full sm:w-auto px-6 py-3.5 rounded-xl bg-white hover:bg-slate-100 text-slate-700 border border-slate-300 font-medium text-sm sm:text-base transition">
+          Ver dinámica del servicio
+        </a>
+      </div>
+    </div>
+  </section>
+
+  <!-- Dinámica en 3 pasos -->
+  <section id="como-funciona" class="py-14 bg-white border-y border-slate-200">
+    <div class="max-w-5xl mx-auto px-4 sm:px-6">
+      <div class="text-center max-w-2xl mx-auto mb-12">
+        <h2 class="text-2xl sm:text-3xl font-bold text-slate-900">Dinámica simple y sin rastro de identidad</h2>
+        <p class="mt-2 text-slate-600 text-sm sm:text-base">
+          Diseñado para reducir la vergüenza, la ansiedad inicial y las barreras de tiempo.
+        </p>
+      </div>
+
+      <div class="grid md:grid-cols-3 gap-6">
+        <div class="p-6 rounded-2xl bg-slate-50 border border-slate-200">
+          <div class="w-9 h-9 rounded-full bg-calma-100 text-calma-700 font-bold flex items-center justify-center text-sm mb-4">1</div>
+          <h3 class="font-semibold text-slate-900 text-lg">Validación puntual</h3>
+          <p class="mt-2 text-sm text-slate-600 leading-relaxed">
+            Ingresas tu correo institucional solo para comprobar que eres estudiante. En este prototipo el correo se descarta al instante y no se vincula a tu sesión.
+          </p>
+        </div>
+
+        <div class="p-6 rounded-2xl bg-slate-50 border border-slate-200">
+          <div class="w-9 h-9 rounded-full bg-calma-100 text-calma-700 font-bold flex items-center justify-center text-sm mb-4">2</div>
+          <h3 class="font-semibold text-slate-900 text-lg">Token o alias temporal</h3>
+          <p class="mt-2 text-sm text-slate-600 leading-relaxed">
+            Recibes un código aleatorio de sesión (por ejemplo, <code class="px-1.5 py-0.5 bg-slate-200 rounded text-slate-800">#UPC-4821</code>) para entrar sin revelar tu nombre real ni tu historial.
+          </p>
+        </div>
+
+        <div class="p-6 rounded-2xl bg-slate-50 border border-slate-200">
+          <div class="w-9 h-9 rounded-full bg-menta-100 text-menta-700 font-bold flex items-center justify-center text-sm mb-4">3</div>
+          <h3 class="font-semibold text-slate-900 text-lg">Sala con cámara oculta</h3>
+          <p class="mt-2 text-sm text-slate-600 leading-relaxed">
+            Te conectas desde tu celular o laptop con la cámara apagada por defecto. Puedes hablar por audio o usar el chat si prefieres mayor comodidad.
+          </p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Módulo interactivo: Generador de Token y Salas -->
+  <section id="acceso-anonimo" class="py-16 sm:py-20">
+    <div class="max-w-4xl mx-auto px-4 sm:px-6">
+      <div class="bg-white rounded-3xl border border-slate-200 shadow-sm p-6 sm:p-10">
+        <div class="mb-8">
+          <span class="text-xs font-semibold uppercase tracking-wider text-calma-600">Simulador funcional del prototipo</span>
+          <h2 class="text-2xl sm:text-3xl font-bold text-slate-900 mt-1">Genera tu pase anónimo</h2>
+          <p class="mt-1.5 text-sm text-slate-600">
+            Elige el tipo de espacio, valida tu correo institucional y obtén un enlace directo a una sala de Jitsi Meet configurada con cámara apagada.
+          </p>
+        </div>
+
+        <!-- Selector de modalidad -->
+        <div class="grid grid-cols-2 gap-3 p-1.5 bg-slate-100 rounded-xl mb-6">
+          <button type="button" id="tab-individual" onclick="cambiarModalidad('individual')"
+            class="py-2.5 px-4 rounded-lg text-sm font-semibold bg-white text-slate-900 shadow-sm transition">
+            Asesoría 1 a 1 (30 min)
+          </button>
+          <button type="button" id="tab-taller" onclick="cambiarModalidad('taller')"
+            class="py-2.5 px-4 rounded-lg text-sm font-semibold text-slate-600 hover:text-slate-900 transition">
+            Taller Grupal en Vivo
+          </button>
+        </div>
+
+        <form id="token-form" onsubmit="generarToken(event)" class="space-y-5">
+          <div>
+            <label for="correo" class="block text-sm font-medium text-slate-700 mb-1.5">
+              Correo institucional para validación rápida
+            </label>
+            <input
+              type="email"
+              id="correo"
+              required
+              placeholder="ejemplo: u202412345@upc.edu.pe"
+              class="w-full px-4 py-3 rounded-xl border border-slate-300 focus:ring-2 focus:ring-calma-600 focus:border-calma-600 outline-none text-sm"
+            />
+            <p id="error-correo" class="hidden mt-1.5 text-xs text-red-600 font-medium">
+              Ingresa un correo institucional válido (que termine en @upc.edu.pe).
+            </p>
+          </div>
+
+          <!-- Opciones para asesoría individual -->
+          <div id="campo-horario">
+            <label for="horario" class="block text-sm font-medium text-slate-700 mb-1.5">
+              Franja horaria disponible (simulada)
+            </label>
+            <select id="horario" class="w-full px-4 py-3 rounded-xl border border-slate-300 focus:ring-2 focus:ring-calma-600 outline-none text-sm bg-white">
+              <option value="Hoy · 16:00 - 16:30">Hoy · 16:00 - 16:30</option>
+              <option value="Hoy · 18:00 - 18:30">Hoy · 18:00 - 18:30</option>
+              <option value="Mañana · 10:00 - 10:30">Mañana · 10:00 - 10:30</option>
+              <option value="Mañana · 15:30 - 16:00">Mañana · 15:30 - 16:00</option>
+            </select>
+          </div>
+
+          <!-- Opciones para taller grupal -->
+          <div id="campo-taller" class="hidden">
+            <label for="taller" class="block text-sm font-medium text-slate-700 mb-1.5">
+              Taller disponible
+            </label>
+            <select id="taller" class="w-full px-4 py-3 rounded-xl border border-slate-300 focus:ring-2 focus:ring-calma-600 outline-none text-sm bg-white">
+              <option value="Taller-Estres-Examenes">Regulación emocional y estrés en época de exámenes</option>
+              <option value="Taller-Sobrecarga-Estudio-Trabajo">Manejo del tiempo: estudiar y trabajar sin agotarse</option>
+              <option value="Taller-Ansiedad-Primeros-Ciclos">Adaptación a la vida universitaria en primeros ciclos</option>
+            </select>
+          </div>
+
+          <button type="submit" class="w-full py-3.5 px-6 rounded-xl bg-menta-600 hover:bg-menta-700 text-white font-semibold text-sm sm:text-base transition shadow-sm cursor-pointer">
+            Generar código anónimo y enlace de sala
+          </button>
+        </form>
+
+        <!-- Resultado del token -->
+        <div id="resultado-token" class="hidden mt-8 p-6 rounded-2xl bg-menta-50 border border-menta-200">
+          <div class="flex flex-wrap items-center justify-between gap-2 pb-4 border-b border-menta-200/80">
+            <div>
+              <span class="text-xs font-semibold uppercase tracking-wider text-menta-700">Pase generado · Correo descartado en pantalla</span>
+              <div class="flex items-center gap-3 mt-1">
+                <span id="codigo-generado" class="text-2xl font-bold text-slate-900 tracking-wide">#UPC-0000</span>
+                <button type="button" onclick="copiarCodigo()" class="text-xs px-2.5 py-1 rounded-md bg-white border border-menta-300 text-menta-700 hover:bg-menta-100 font-medium transition">
+                  Copiar código
+                </button>
+              </div>
+            </div>
+            <span id="detalle-sesion" class="text-xs sm:text-sm font-medium text-slate-700 bg-white px-3 py-1.5 rounded-lg border border-menta-200"></span>
+          </div>
+
+          <p class="mt-4 text-sm text-slate-700 leading-relaxed">
+            Al abrir la sala, tu nombre aparecerá como <strong id="alias-mostrado"></strong> y la cámara iniciará apagada por defecto.
+            Si deseas participar en dinámicas grupales por escrito sin mostrar tu identidad, también puedes complementar la sesión con herramientas de preguntas anónimas como Slido.
+          </p>
+
+          <div class="mt-5 flex flex-col sm:flex-row gap-3">
+            <a id="enlace-sala" href="#" target="_blank" rel="noopener noreferrer"
+              class="inline-flex justify-center items-center px-5 py-3 rounded-xl bg-calma-600 hover:bg-calma-700 text-white font-semibold text-sm transition">
+              Abrir sala virtual anónima
+            </a>
+            <button type="button" onclick="reiniciarFormulario()"
+              class="inline-flex justify-center items-center px-4 py-3 rounded-xl bg-white hover:bg-slate-100 text-slate-700 border border-slate-300 font-medium text-sm transition">
+              Generar otro código
+            </button>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Preguntas frecuentes -->
+  <section id="faq" class="py-14 bg-white border-t border-slate-200">
+    <div class="max-w-3xl mx-auto px-4 sm:px-6 space-y-6">
+      <h2 class="text-2xl font-bold text-slate-900 text-center">Preguntas frecuentes del prototipo</h2>
+
+      <div class="p-5 rounded-2xl bg-slate-50 border border-slate-200">
+        <h3 class="font-semibold text-slate-900">¿Por qué se pide el correo institucional si el servicio es anónimo?</h3>
+        <p class="mt-1.5 text-sm text-slate-600">
+          Solo sirve como filtro de pertenencia a la comunidad universitaria. En una implementación real, el sistema emite el token sin almacenar la relación entre el correo y el código de sesión.
+        </p>
+      </div>
+
+      <div class="p-5 rounded-2xl bg-slate-50 border border-slate-200">
+        <h3 class="font-semibold text-slate-900">¿Qué pasa si me pongo nervioso y no quiero hablar por micrófono?</h3>
+        <p class="mt-1.5 text-sm text-slate-600">
+          La sala mantiene la cámara apagada desde el inicio y permite comunicarse mediante el chat escrito o con el micrófono silenciado hasta que te sientas cómodo.
+        </p>
+      </div>
+
+      <div class="p-5 rounded-2xl bg-slate-50 border border-slate-200">
+        <h3 class="font-semibold text-slate-900">¿Reemplaza a una atención clínica presencial cuando hay crisis graves?</h3>
+        <p class="mt-1.5 text-sm text-slate-600">
+          No. Es una puerta de entrada rápida y de baja barrera para manejar estrés académico, ansiedad cotidiana y orientación inicial; los casos complejos deben derivarse a atención profesional especializada.
+        </p>
+      </div>
+    </div>
+  </section>
+
+  <footer class="py-8 text-center text-xs text-slate-500 border-t border-slate-200 bg-slate-50">
+    Prototipo académico «Una oportunidad para todos» · Enfoque en bienestar estudiantil y ODS 4.
+  </footer>
+
+  <script>
+    let modalidadActual = 'individual';
+
+    function cambiarModalidad(nuevaModalidad) {
+      modalidadActual = nuevaModalidad;
+      const tabInd = document.getElementById('tab-individual');
+      const tabTal = document.getElementById('tab-taller');
+      const campoHor = document.getElementById('campo-horario');
+      const campoTal = document.getElementById('campo-taller');
+
+      if (nuevaModalidad === 'individual') {
+        tabInd.className = 'py-2.5 px-4 rounded-lg text-sm font-semibold bg-white text-slate-900 shadow-sm transition';
+        tabTal.className = 'py-2.5 px-4 rounded-lg text-sm font-semibold text-slate-600 hover:text-slate-900 transition';
+        campoHor.classList.remove('hidden');
+        campoTal.classList.add('hidden');
+      } else {
+        tabTal.className = 'py-2.5 px-4 rounded-lg text-sm font-semibold bg-white text-slate-900 shadow-sm transition';
+        tabInd.className = 'py-2.5 px-4 rounded-lg text-sm font-semibold text-slate-600 hover:text-slate-900 transition';
+        campoTal.classList.remove('hidden');
+        campoHor.classList.add('hidden');
+      }
+    }
+
+    function generarToken(event) {
+      event.preventDefault();
+      const inputCorreo = document.getElementById('correo');
+      const errorCorreo = document.getElementById('error-correo');
+      const correoValor = inputCorreo.value.trim().toLowerCase();
+
+      if (!correoValor.endsWith('@upc.edu.pe')) {
+        errorCorreo.classList.remove('hidden');
+        inputCorreo.focus();
+        return;
+      }
+
+      errorCorreo.classList.add('hidden');
+
+      const numeroAleatorio = Math.floor(1000 + Math.random() * 9000);
+      const token = `#UPC-${numeroAleatorio}`;
+      const alias = `Estudiante ${token}`;
+
+      // Limpia el campo del correo de la vista inmediatamente
+      inputCorreo.value = '';
+
+      let nombreSala = '';
+      let detalle = '';
+
+      if (modalidadActual === 'individual') {
+        const horario = document.getElementById('horario').value;
+        nombreSala = `UPC-Apoyo-1a1-${numeroAleatorio}`;
+        detalle = `Asesoría 1 a 1 · ${horario}`;
+      } else {
+        const tallerId = document.getElementById('taller').value;
+        const tallerTexto = document.getElementById('taller').options[document.getElementById('taller').selectedIndex].text;
+        nombreSala = `UPC-${tallerId}`;
+        detalle = `Taller grupal · ${tallerTexto}`;
+      }
+
+      const urlJitsi = `https://meet.jit.si/${encodeURIComponent(nombreSala)}#userInfo.displayName="${encodeURIComponent(alias)}"&config.startWithVideoMuted=true`;
+
+      document.getElementById('codigo-generado').textContent = token;
+      document.getElementById('alias-mostrado').textContent = alias;
+      document.getElementById('detalle-sesion').textContent = detalle;
+      document.getElementById('enlace-sala').href = urlJitsi;
+
+      document.getElementById('resultado-token').classList.remove('hidden');
+      document.getElementById('resultado-token').scrollIntoView({ behavior: 'smooth', block: 'nearest' });
+    }
+
+    function copiarCodigo() {
+      const codigo = document.getElementById('codigo-generado').textContent;
+      navigator.clipboard?.writeText(codigo);
+    }
+
+    function reiniciarFormulario() {
+      document.getElementById('resultado-token').classList.add('hidden');
+      document.getElementById('correo').focus();
+    }
+  </script>
+</body>
+</html>
